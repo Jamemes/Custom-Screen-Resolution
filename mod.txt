@@ -2,7 +2,7 @@
 	"name": "Custom Screen Resolution",
 	"description": "Custom Screen Resolution.",
 	"author": "James",
-	"version": "3",
+	"version": "4",
 	"hooks": [
 		{"hook_id": "lib/managers/menumanager",	"script_path": "res.lua"}
 	],

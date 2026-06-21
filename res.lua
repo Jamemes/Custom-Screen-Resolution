@@ -1,4 +1,9 @@
-local max_res = RenderSettings.modes[#RenderSettings.modes]
+local max_res = deep_clone(RenderSettings.modes)
+table.sort(max_res, function(a, b)
+	return a.x < b.x
+end)
+max_res = max_res[#max_res]
+
 local function res_allowed_fullscreen(res)
 	local allowed = false
 	for _, allowed_res in pairs(RenderSettings.modes) do
